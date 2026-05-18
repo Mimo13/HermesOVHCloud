@@ -1,0 +1,97 @@
+name: hermes-ovh-cloud
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: ovh-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-bots_dashboard}
+      POSTGRES_USER: ${POSTGRES_USER:-botuser}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./services/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-botuser} -d ${POSTGRES_DB:-bots_dashboard}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  hermes-bot:
+    build:
+      context: ./apps/bots-trading-hermes
+      dockerfile: Dockerfile
+    container_name: ovh-hermes-bot
+    restart: unless-stopped
+    environment:
+      HERMES_BOT_PROJECT_DIR: /app
+      HERMES_BOT_DATA_DIR: /app/data
+      HERMES_BOT_CONFIG_PATH: /app/config.json
+      POLYMARKET_ENABLE_CLOB: ${POLYMARKET_ENABLE_CLOB:-false}
+      POLYMARKET_API_KEY: ${POLYMARKET_API_KEY:-}
+      POLYMARKET_SECRET: ${POLYMARKET_SECRET:-}
+      POLYMARKET_PASSPHRASE: ${POLYMARKET_PASSPHRASE:-}
+      POLYMARKET_FUNDER: ${POLYMARKET_FUNDER:-}
+      POLYMARKET_PROXY_ADDRESS: ${POLYMARKET_PROXY_ADDRESS:-}
+      BINANCE_API_KEY: ${BINANCE_API_KEY:-}
+      BINANCE_API_SECRET: ${BINANCE_API_SECRET:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      LUNARCRUSH_API_KEY: ${LUNARCRUSH_API_KEY:-}
+      COINMARKETCAP_API_KEY: ${COINMARKETCAP_API_KEY:-}
+    ports:
+      - "${HERMES_BOT_PORT:-8001}:8001"
+    volumes:
+      - hermes_bot_data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8001/api/status >/dev/null"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+
+  dashboard:
+    build:
+      context: ./apps/bots-trading-autonomos
+      dockerfile: Dockerfile
+    container_name: ovh-dashboard
+    restart: unless-stopped
+    environment:
+      BTA_ROOT: /app
+      DATABASE_URL: postgresql://${POSTGRES_USER:-botuser}:${POSTGRES_PASSWORD:-change-me}@postgres:5432/${POSTGRES_DB:-bots_dashboard}
+    ports:
+      - "${DASHBOARD_PORT:-8787}:8787"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - dashboard_runtime:/app/runtime
+      - dashboard_data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8787/api/health >/dev/null"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+
+  # Opcional: Hermes Agent en contenedor (perfil dedicado).
+  # La migración principal recomendada mantiene Hermes Agent en host (systemd) con hermes backup/restore.
+  hermes-agent:
+    image: ghcr.io/nousresearch/hermes-agent:latest
+    container_name: ovh-hermes-agent
+    profiles: ["agent"]
+    restart: unless-stopped
+    env_file:
+      - ./.env
+    volumes:
+      - hermes_agent_home:/root/.hermes
+      - ./backups:/backups
+    ports:
+      - "${HERMES_DASHBOARD_PORT:-9119}:9119"
+
+volumes:
+  postgres_data:
+  hermes_bot_data:
+  dashboard_runtime:
+  dashboard_data:
+  hermes_agent_home:

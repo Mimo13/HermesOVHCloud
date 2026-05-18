@@ -9,7 +9,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 import psycopg
 
-ROOT=Path('/Users/mimo13/bots-trading-autonomos-runtime')
+ROOT=Path(os.getenv('BTA_ROOT', Path(__file__).resolve().parents[1]))
 DB_URL=os.getenv('DATABASE_URL','postgresql:///bots_dashboard')
 app=FastAPI(title='Bots Trading Dashboard')
 app.mount('/static', StaticFiles(directory=str(ROOT/'frontend')), name='static')
