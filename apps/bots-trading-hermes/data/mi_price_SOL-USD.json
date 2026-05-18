@@ -1,0 +1,14 @@
+{
+  "symbol": "SOL-USD",
+  "price": 85.5,
+  "previous_close": 85.1729507446289,
+  "change": 0.327,
+  "change_pct": 0.38,
+  "currency": "USD",
+  "exchange": "CCC",
+  "market_state": "",
+  "52w_high": 253.2099,
+  "52w_low": 68.69182,
+  "source": "Yahoo Finance",
+  "timestamp": "2026-05-18T12:57:56.141662+00:00"
+}

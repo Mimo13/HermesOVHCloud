@@ -1,0 +1,39 @@
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtualenvs
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# Runtime/state generated files
+backups/
+services/postgres/data/
+apps/**/runtime/logs/
+apps/**/runtime/orchestrator/
+apps/**/runtime/risk/
+apps/**/data/*.log
+
+# Large/generated artifacts
+*.sqlite
+*.db
+*.zip
+*.tar
+*.tar.gz

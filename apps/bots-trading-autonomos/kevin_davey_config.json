@@ -1,0 +1,11 @@
+{
+  "initial_balance": 100.0,
+  "position_size_pct": 0.15,
+  "ema_period": 20,
+  "atr_period": 28,
+  "atr_sl_mult": 2.5,
+  "rr": 1.25,
+  "max_trades_per_day": 1,
+  "min_position_usd": 10.0,
+  "symbol": "BNBUSDC"
+}

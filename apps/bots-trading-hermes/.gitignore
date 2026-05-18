@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/wallet.json
+data/engine_state.json
+data/last_check.json
+capturas-video/
+.env

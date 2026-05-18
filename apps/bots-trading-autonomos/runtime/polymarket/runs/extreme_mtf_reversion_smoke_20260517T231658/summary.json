@@ -1,0 +1,38 @@
+{
+  "initial_balance": 100.0,
+  "final_balance": 100.0,
+  "total_pnl": 0.0,
+  "total_trades": 0,
+  "wins": 0,
+  "losses": 0,
+  "win_rate_percent": 0.0,
+  "position_value": 0.0,
+  "max_drawdown_percent": 0.0,
+  "symbol": "SOLUSDT",
+  "timeframe": "5m/1h/1d",
+  "context": {
+    "daily_ok": false,
+    "daily_reason": "D1_ACCEL_DECEL_15.07",
+    "h1_ok": false,
+    "h1_reason": "H1_NO_FLIP",
+    "fib_618": 86.45042,
+    "fib_750": 86.2775
+  },
+  "config": {
+    "initial_balance": 100.0,
+    "symbol": "SOLUSDT",
+    "max_trades_per_day": 2,
+    "position_size_pct": 0.25,
+    "min_position_usd": 10.0,
+    "fib_entry": 0.618,
+    "fib_sl": 0.75,
+    "min_daily_swing_pct": 3.0,
+    "max_daily_swing_pct": 12.0,
+    "lookback_5m": 120
+  },
+  "outputs": {
+    "decisions_log": "runtime/polymarket/runs/extreme_mtf_reversion_smoke_20260517T231658/decisions_log.csv",
+    "trades_log": "runtime/polymarket/runs/extreme_mtf_reversion_smoke_20260517T231658/trades_log.csv",
+    "summary_json": "runtime/polymarket/runs/extreme_mtf_reversion_smoke_20260517T231658/summary.json"
+  }
+}

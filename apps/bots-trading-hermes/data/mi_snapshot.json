@@ -1,0 +1,95 @@
+{
+  "indices": [
+    {
+      "symbol": "^GSPC",
+      "price": 7408.5,
+      "change_pct": -1.24,
+      "currency": "USD"
+    },
+    {
+      "symbol": "^DJI",
+      "price": 49526.17,
+      "change_pct": -1.07,
+      "currency": "USD"
+    },
+    {
+      "symbol": "^IXIC",
+      "price": 26225.145,
+      "change_pct": -1.54,
+      "currency": "USD"
+    },
+    {
+      "symbol": "^VIX",
+      "price": 18.43,
+      "change_pct": 6.78,
+      "currency": "USD"
+    }
+  ],
+  "crypto": [
+    {
+      "symbol": "BTC-USD",
+      "price": 78244.61,
+      "change_pct": 0.14,
+      "currency": "USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "price": 2188.72,
+      "change_pct": 0.41,
+      "currency": "USD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "price": 86.64,
+      "change_pct": 0.12,
+      "currency": "USD"
+    },
+    {
+      "symbol": "BNB-USD",
+      "price": 654.38,
+      "change_pct": -0.28,
+      "currency": "USD"
+    }
+  ],
+  "fx": [
+    {
+      "symbol": "EURUSD=X",
+      "price": 1.1624,
+      "change_pct": -0.33,
+      "currency": "USD"
+    },
+    {
+      "symbol": "GBPUSD=X",
+      "price": 1.3327,
+      "change_pct": -0.48,
+      "currency": "USD"
+    },
+    {
+      "symbol": "JPYUSD=X",
+      "price": 0.0063,
+      "change_pct": -0.22,
+      "currency": "USD"
+    }
+  ],
+  "etfs": [
+    {
+      "symbol": "SPY",
+      "price": 739.17,
+      "change_pct": -1.2,
+      "currency": "USD"
+    },
+    {
+      "symbol": "QQQ",
+      "price": 708.93,
+      "change_pct": -1.51,
+      "currency": "USD"
+    },
+    {
+      "symbol": "GLD",
+      "price": 417.29,
+      "change_pct": -2.32,
+      "currency": "USD"
+    }
+  ],
+  "timestamp": "2026-05-17T20:55:03.023937+00:00"
+}

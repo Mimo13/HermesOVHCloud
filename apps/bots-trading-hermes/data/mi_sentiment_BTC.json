@@ -1,0 +1,59 @@
+{
+  "symbol": "BTC",
+  "sentiment_score": 0.125,
+  "sentiment_label": "Bullish",
+  "posts_analyzed": 25,
+  "bullish_count": 9,
+  "bearish_count": 0,
+  "neutral_count": 16,
+  "top_posts": [
+    {
+      "title": "Bybit EU Promo: Ottieni 25\u20ac Bonus + 20$ Bonus Carta | Bonus Extra: Netflix, ChatGPT e Spotify Gratis! \ud83c\udf81",
+      "upvotes": 1,
+      "comments": 0,
+      "sentiment": "neutral",
+      "url": "https://reddit.com/r/CodiciAmicoITA/comments/1tg0vmw/bybit_eu_promo_ottieni_25_bonus_20_bonus_carta/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "CRYPTODATEX \u2014 BTC Weekly Market Intelligence",
+      "upvotes": 1,
+      "comments": 0,
+      "sentiment": "neutral",
+      "url": "https://reddit.com/r/CRYPTODATEX/comments/1tg0upf/cryptodatex_btc_weekly_market_intelligence/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "$BTC",
+      "upvotes": 1,
+      "comments": 0,
+      "sentiment": "neutral",
+      "url": "https://reddit.com/r/BerlinSC/comments/1tg0tt9/btc/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "Kraken US referral \u2014 up to $300 BTC bonus, worked today",
+      "upvotes": 1,
+      "comments": 1,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/ReferralsCity/comments/1tg0tqv/kraken_us_referral_up_to_300_btc_bonus_worked/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "Bybit EU Promo: Ottieni 25\u20ac Bonus + 20$ Bonus Carta | Bonus Extra: Netflix, ChatGPT e Spotify Gratis! \ud83c\udf81",
+      "upvotes": 1,
+      "comments": 0,
+      "sentiment": "neutral",
+      "url": "https://reddit.com/r/ReferralITA/comments/1tg0t2t/bybit_eu_promo_ottieni_25_bonus_20_bonus_carta/",
+      "subreddit": "r/wallstreetbets"
+    }
+  ],
+  "sources": [
+    "r/wallstreetbets",
+    "r/stocks",
+    "r/investing",
+    "r/CryptoCurrency",
+    "r/StockMarket"
+  ],
+  "timestamp": "2026-05-17T20:45:50.546116+00:00"
+}

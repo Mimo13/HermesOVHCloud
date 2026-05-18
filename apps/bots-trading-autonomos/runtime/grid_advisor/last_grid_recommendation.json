@@ -1,0 +1,23 @@
+{
+  "ts": "2026-05-09T16:42:40.252713Z",
+  "market_data": {
+    "sources_available": {
+      "binance_futures": true,
+      "coingecko": true,
+      "coinmarketcap": true,
+      "xrpscan": true,
+      "tradingview": true
+    },
+    "sources_missing": [],
+    "xrp_price": 1.4172685919368384
+  },
+  "grid": {
+    "grid_min_price": 0.85,
+    "grid_max_price": 2.27,
+    "grid_levels": 10,
+    "confidence": 0.3,
+    "reason": "LLM no disponible, grid conservador por defecto",
+    "market_regime": "neutral",
+    "next_rebalance_hours": 6
+  }
+}

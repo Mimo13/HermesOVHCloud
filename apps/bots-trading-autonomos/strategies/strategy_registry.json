@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "promotion_gate": {
+    "min_oos_trades": 30,
+    "min_profit_factor": 1.2,
+    "max_drawdown_pct": 6.0,
+    "min_stability_score": 60.0,
+    "max_correlation_to_active_bots": 0.7
+  },
+  "strategies": [
+    {
+      "id": "kevin_davey",
+      "bot_name": "kevin_davey",
+      "name": "Kevin Davey Pattern Breakout",
+      "state": "shadow",
+      "universe": ["BNBUSDC", "BTCUSDT"],
+      "timeframe": "4h",
+      "thesis": "mechanical pattern breakout filtered by EMA40",
+      "allowed_regimes": ["bull"],
+      "cost_model": {"fee_bps": 10, "slippage_bps": 5}
+    },
+    {
+      "id": "extreme_mtf_reversion",
+      "bot_name": "extreme_mtf_reversion",
+      "name": "Extreme MTF Reversion",
+      "state": "sandbox",
+      "universe": ["SOLUSDT"],
+      "timeframe": "5m/1h/1d",
+      "thesis": "daily extreme plus lower timeframe reversal",
+      "allowed_regimes": ["sideways", "bull"],
+      "cost_model": {"fee_bps": 10, "slippage_bps": 6}
+    },
+    {
+      "id": "session_sweep_fvg",
+      "bot_name": "session_sweep_fvg",
+      "name": "Session Sweep FVG",
+      "state": "sandbox",
+      "universe": ["SOLUSDT"],
+      "timeframe": "1m/1h",
+      "thesis": "liquidity sweep with fair value gap trigger",
+      "allowed_regimes": ["sideways", "bull", "bear"],
+      "cost_model": {"fee_bps": 10, "slippage_bps": 8}
+    }
+  ]
+}

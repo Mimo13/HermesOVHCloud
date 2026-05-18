@@ -1,0 +1,16 @@
+{
+  "initial_balance": 100.0,
+  "symbol": "SOLUSDT",
+  "tz": "Europe/Madrid",
+  "london_start": "09:00",
+  "london_end": "11:00",
+  "ny_start": "14:00",
+  "ny_end": "16:30",
+  "max_trades_per_session": 2,
+  "allow_reentry": true,
+  "position_size_pct": 0.2,
+  "min_position_usd": 10.0,
+  "rr": 2.0,
+  "sweep_lookback_h1": 24
+}
+

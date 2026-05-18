@@ -1,0 +1,59 @@
+{
+  "symbol": "BTC",
+  "sentiment_score": 0.352,
+  "sentiment_label": "Strongly Bullish",
+  "posts_analyzed": 25,
+  "bullish_count": 15,
+  "bearish_count": 0,
+  "neutral_count": 10,
+  "top_posts": [
+    {
+      "title": "XRP Historical",
+      "upvotes": 2,
+      "comments": 1,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/XRPUnite/comments/1tfzvo7/xrp_historical/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "XRP Historical",
+      "upvotes": 2,
+      "comments": 1,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/XRPUnite/comments/1tfzvo7/xrp_historical/",
+      "subreddit": "r/stocks"
+    },
+    {
+      "title": "XRP Historical",
+      "upvotes": 2,
+      "comments": 1,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/XRPUnite/comments/1tfzvo7/xrp_historical/",
+      "subreddit": "r/investing"
+    },
+    {
+      "title": "XRP Historical",
+      "upvotes": 2,
+      "comments": 1,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/XRPUnite/comments/1tfzvo7/xrp_historical/",
+      "subreddit": "r/CryptoCurrency"
+    },
+    {
+      "title": "XRP Historical",
+      "upvotes": 2,
+      "comments": 1,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/XRPUnite/comments/1tfzvo7/xrp_historical/",
+      "subreddit": "r/StockMarket"
+    }
+  ],
+  "sources": [
+    "r/wallstreetbets",
+    "r/stocks",
+    "r/investing",
+    "r/CryptoCurrency",
+    "r/StockMarket"
+  ],
+  "timestamp": "2026-05-17T20:04:43.456813+00:00"
+}

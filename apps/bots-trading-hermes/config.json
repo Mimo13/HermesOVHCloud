@@ -1,0 +1,52 @@
+{
+  "traders": [
+    {
+      "wallet": "0x8692a1a820d3dd23cf0dcab4030ae369667dfbac",
+      "label": "Consistent Bull (BTC $5)",
+      "avg_trade_size": 5.12,
+      "direction": "BUY_UP",
+      "enabled": true
+    },
+    {
+      "wallet": "0xe0229e10a858860218b6132f4234602c47bd6603",
+      "label": "$20 Precision Trader",
+      "avg_trade_size": 20.0,
+      "direction": "BUY_UP",
+      "enabled": true
+    },
+    {
+      "wallet": "0xc8d27d1946f7f4511d1ef5f9144db21f67bca0e2",
+      "label": "Perfect $5 Striker",
+      "avg_trade_size": 5.0,
+      "direction": "BUY_UP",
+      "enabled": true
+    },
+    {
+      "wallet": "0x510ae1a69ea3fa6f95027157128c25563508d77f",
+      "label": "Multi-Asset Bull",
+      "avg_trade_size": 5.67,
+      "direction": "BUY_UP",
+      "enabled": true
+    },
+    {
+      "wallet": "0xa42a794c099e553f407d9dc9a9e614dd46d4cb8e",
+      "label": "Consistent Bear (Down)",
+      "avg_trade_size": 5.71,
+      "direction": "BUY_DOWN",
+      "enabled": true
+    }
+  ],
+  "strategy": {
+    "max_entry_price": 0.95,
+    "min_leader_size": 5.0,
+    "max_exposure_total": 100.0,
+    "max_exposure_per_market": 20.0,
+    "default_bet_size": 10.0,
+    "kill_switch": false
+  },
+  "mode": "paper",
+  "initial_balance": 200.0,
+  "poll_interval_seconds": 60,
+  "data_dir": "data",
+  "dashboard_port": 8000
+}

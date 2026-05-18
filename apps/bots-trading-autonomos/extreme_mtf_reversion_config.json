@@ -1,0 +1,13 @@
+{
+  "initial_balance": 100.0,
+  "symbol": "SOLUSDT",
+  "max_trades_per_day": 3,
+  "position_size_pct": 0.2,
+  "min_position_usd": 10.0,
+  "fib_entry": 0.618,
+  "fib_sl": 0.75,
+  "min_daily_swing_pct": 2.0,
+  "max_daily_swing_pct": 20.0,
+  "lookback_5m": 220,
+  "require_daily_extreme": false
+}

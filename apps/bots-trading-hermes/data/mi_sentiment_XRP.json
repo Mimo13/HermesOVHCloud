@@ -1,0 +1,59 @@
+{
+  "symbol": "XRP",
+  "sentiment_score": 0.5,
+  "sentiment_label": "Strongly Bullish",
+  "posts_analyzed": 25,
+  "bullish_count": 20,
+  "bearish_count": 5,
+  "neutral_count": 0,
+  "top_posts": [
+    {
+      "title": "We\u2019ve had the eras of airdrops &amp; NFT, fun ride, right?",
+      "upvotes": 1,
+      "comments": 0,
+      "sentiment": "bearish",
+      "url": "https://reddit.com/r/Rubic/comments/1tgl3sc/weve_had_the_eras_of_airdrops_nft_fun_ride_right/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "US Senate Advances Digital Asset Market Clarity Act as Bitcoin ETFs Record Largest Outflow Since January",
+      "upvotes": 1,
+      "comments": 0,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/YesIntelligent/comments/1tgl2ee/us_senate_advances_digital_asset_market_clarity/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "The Quiet Unlock",
+      "upvotes": 1,
+      "comments": 0,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/XRPWorld/comments/1tgl0se/the_quiet_unlock/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "Freelancing in crypto was supposed to save me money, not cost me more",
+      "upvotes": 1,
+      "comments": 3,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/XRPUnite/comments/1tgkxzb/freelancing_in_crypto_was_supposed_to_save_me/",
+      "subreddit": "r/wallstreetbets"
+    },
+    {
+      "title": "Institutional Investors Keep Accumulating XRP Despite Stagnation",
+      "upvotes": 1,
+      "comments": 0,
+      "sentiment": "bullish",
+      "url": "https://reddit.com/r/RWATimes/comments/1tgkt2w/institutional_investors_keep_accumulating_xrp/",
+      "subreddit": "r/wallstreetbets"
+    }
+  ],
+  "sources": [
+    "r/wallstreetbets",
+    "r/stocks",
+    "r/investing",
+    "r/CryptoCurrency",
+    "r/StockMarket"
+  ],
+  "timestamp": "2026-05-18T12:46:13.427214+00:00"
+}
