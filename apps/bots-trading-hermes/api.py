@@ -8,7 +8,7 @@ Uses the SAME ShadowEngine and PaperWallet as the dashboard,
 so all data is identical.
 
 Usage:
-  /opt/homebrew/bin/python3.11 /Volumes/Almacen/Desarrollo/bots-trading-hermes/api.py [port]
+  python3 api.py [port]
 
 Endpoints:
   GET /api              - Lista de endpoints disponibles

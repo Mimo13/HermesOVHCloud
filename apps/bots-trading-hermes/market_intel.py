@@ -23,7 +23,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 from typing import Optional
 
-PROJECT_DIR = Path("/Volumes/Almacen/Desarrollo/bots-trading-hermes")
+PROJECT_DIR = Path(__file__).resolve().parent
 TRADING_PY = Path.home() / ".openclaw" / "tools" / "trading.py"
 
 # ── Imports from venv ──

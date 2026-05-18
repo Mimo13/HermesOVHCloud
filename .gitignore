@@ -26,10 +26,18 @@ venv/
 # Runtime/state generated files
 backups/
 services/postgres/data/
-apps/**/runtime/logs/
-apps/**/runtime/orchestrator/
-apps/**/runtime/risk/
-apps/**/data/*.log
+apps/**/runtime/**
+apps/**/archive/**
+apps/**/analisis/**
+apps/**/data/**
+!apps/**/data/.gitkeep
+
+# Project local/secrets
+apps/**/.env
+apps/**/.env.local
+apps/**/.env.*
+!apps/**/.env.example
+!apps/**/.env.template
 
 # Large/generated artifacts
 *.sqlite
@@ -37,3 +45,5 @@ apps/**/data/*.log
 *.zip
 *.tar
 *.tar.gz
+*.csv
+*.jsonl
